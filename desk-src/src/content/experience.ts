@@ -37,7 +37,8 @@ export const experience: Job[] = [
     end: 'Oct 2026',
     bullets: [
       { en: 'Supervised by Prof. Long Wei.', zh: '指导老师：Prof. Long Wei。' },
-      { en: 'Multiphysics post-training: from decoupled modules to coupled equilibria. First author, under review.', zh: '多物理场后训练：从解耦模块到耦合平衡。第一作者，在审。' },
+      { en: 'Multiphysics post-training: from decoupled modules to coupled equilibria, ICLR 2027. First author.', zh: '多物理场后训练：从解耦模块到耦合平衡，ICLR 2027。第一作者。' },
+      { en: 'Occam’s Progressive Harness: agentic migration of legacy scientific programs, ICLR 2027.', zh: 'Occam’s Progressive Harness：用 agent 迁移遗留科学计算程序，ICLR 2027。' },
     ],
   },
   {
